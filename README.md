@@ -86,6 +86,7 @@
 - Led campus-level technical initiatives.
 - Organized a Google Cloud campaign encouraging 100+ students to complete the campaign.
 - Coordinated technical events, workshops, and hands-on learning activities.
+- Department Placement coordinator.
 
 ---
 
