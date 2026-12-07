@@ -28,8 +28,8 @@
 - JavaScript
 
 **Frontend Development**
-- HTML5
-- CSS3
+- HTML
+- CSS
 - React.js
 
 **Backend Development**
@@ -86,14 +86,6 @@
 - Led campus-level technical initiatives.
 - Organized a Google Cloud campaign encouraging 100+ students to complete the campaign.
 - Coordinated technical events, workshops, and hands-on learning activities.
-
----
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=darshika-03&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=darshika-03&layout=compact&theme=tokyonight)
 
 ---
 
